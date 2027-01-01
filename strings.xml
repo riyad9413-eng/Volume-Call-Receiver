@@ -1,0 +1,4 @@
+<resources>
+<string name="app_name">Button Call Answer</string>
+<string name="accessibility_description">Detects enabled volume keys to answer incoming calls.</string>
+</resources>
